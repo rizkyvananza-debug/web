@@ -1,5 +1,5 @@
 
-const OWNER_CONTACT = "https://wa.me/31687593822";
+const OWNER_CONTACT = "https://wa.me/6285188623501";
 // Ganti dengan link WhatsApp owner yang sebenarnya.
 
 const products = [
@@ -10,8 +10,8 @@ const products = [
     description:
       "Teman untuk menghidupkan suasana grup WhatsApp. Cocok untuk kamu yang ingin menikmati keseruan bersama teman-teman.",
     prices: [
-      { duration: "1 Month", price: "Rp6.000" },
-      { duration: "2 Month", price: "Rp12.000" },
+      { duration: "1 Month", price: "Rp5.000" },
+      { duration: "2 Month", price: "Rp10.000" },
       { duration: "Permanent", price: "Rp50.000" },
     ],
     benefits: [
