@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useEffect,useState } from "react";
 import { useParams } from "next/navigation";
 import { supabase } from "../../lib/supabase";
-import "../library.css";
+import "../../list/library.css";
 
 export default function SeriesDetail(){
  const params=useParams<{slug:string}>(); const slug=params.slug;
