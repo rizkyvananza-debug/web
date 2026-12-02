@@ -1333,3 +1333,162 @@ img {
     transition-duration: .01ms !important;
   }
 }
+/* =========================================
+   LIQUID GLASS — ANDREW & LUKE
+   Keeps the original photography and content.
+========================================= */
+:root {
+  color-scheme: dark;
+  --al-ink: #f6f3ed;
+  --al-deep: #080a0d;
+  --al-dark: #10151a;
+  --al-green: #172a27;
+  --al-gold: #c9b58b;
+  --al-gold-light: #e7d8b8;
+  --al-cream: #f4f0e8;
+  --al-muted: #aab3bc;
+  --glass-fill: rgba(255,255,255,.075);
+  --glass-edge: rgba(255,255,255,.19);
+  --glass-shadow: 0 24px 70px rgba(0,0,0,.34), inset 0 1px 0 rgba(255,255,255,.16);
+}
+html, body { background: #080a0d; color: var(--al-cream); }
+body { font-family: Inter, -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif; }
+.al-home {
+  background: radial-gradient(ellipse at 50% 8%, rgba(99,111,124,.20), transparent 40%),
+              radial-gradient(ellipse at 90% 55%, rgba(125,105,75,.10), transparent 36%), #080a0d;
+  color: #f5f2ed;
+}
+.al-header {
+  position: sticky; top: 12px; margin: 12px auto 0; width: min(92%, 1180px);
+  min-height: 72px; padding: 12px 24px; border: 1px solid var(--glass-edge);
+  border-radius: 24px; background: rgba(19,22,27,.58); color: #f5f2ed;
+  -webkit-backdrop-filter: blur(28px) saturate(165%); backdrop-filter: blur(28px) saturate(165%);
+  box-shadow: var(--glass-shadow);
+}
+.al-logo span { font-family: Georgia, serif; font-weight: 500; }
+.al-logo i { color: var(--al-gold-light); }
+.al-logo small { color: #d0c6b5; }
+.al-menu-toggle span { background: #eee6d8; }
+.al-nav.is-open {
+  top: calc(100% + 10px); border: 1px solid var(--glass-edge); border-radius: 20px;
+  background: rgba(22,26,32,.86); -webkit-backdrop-filter: blur(30px) saturate(170%);
+  backdrop-filter: blur(30px) saturate(170%); box-shadow: var(--glass-shadow); overflow: hidden;
+}
+.al-nav.is-open a { border-color: rgba(255,255,255,.09); }
+.al-hero {
+  min-height: 720px; margin: 14px auto 0; width: min(96%, 1440px); padding: 88px 8% 100px;
+  border: 1px solid rgba(255,255,255,.13); border-radius: 34px; overflow: hidden;
+  background: #10151a; isolation: isolate;
+}
+.al-hero-image { background-position: center 42%; filter: saturate(.72) contrast(1.04); }
+.al-hero::after {
+  background: linear-gradient(90deg, rgba(5,8,12,.88) 0%, rgba(7,10,14,.62) 48%, rgba(7,10,14,.22) 100%),
+              linear-gradient(0deg, rgba(7,9,12,.82), transparent 56%);
+}
+.al-hero-content {
+  max-width: 650px; padding: clamp(25px,4vw,44px); border: 1px solid rgba(255,255,255,.20);
+  border-radius: 30px; background: linear-gradient(135deg, rgba(255,255,255,.13), rgba(255,255,255,.035));
+  -webkit-backdrop-filter: blur(24px) saturate(145%); backdrop-filter: blur(24px) saturate(145%);
+  box-shadow: 0 30px 90px rgba(0,0,0,.30), inset 0 1px 0 rgba(255,255,255,.20);
+}
+.al-eyebrow { color: #e2d2b2; letter-spacing: 2.2px; }
+.al-hero h1 { color: #fff; font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+.al-hero h1 span, .al-hero h1 em { color: #e8ddc9; }
+.al-line { background: linear-gradient(90deg, #e7d8b8, transparent); }
+.al-description { color: rgba(246,244,239,.82); }
+.al-button, .al-list-button { border-radius: 999px; min-height: 54px; padding: 13px 22px; letter-spacing: 1.1px; }
+.al-button-primary {
+  color: #17191c !important; border: 1px solid rgba(255,255,255,.65);
+  background: linear-gradient(145deg, rgba(255,255,255,.96), rgba(196,202,211,.82));
+  box-shadow: 0 10px 35px rgba(220,225,233,.18), inset 0 1px 0 #fff;
+}
+.al-button-outline, .al-list-button {
+  color: #f6f2e9 !important; border: 1px solid rgba(255,255,255,.25);
+  background: rgba(255,255,255,.075); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.13);
+}
+.al-button:hover, .al-list-button:hover, .al-feature-card:hover { transform: translateY(-3px); }
+.al-hero-caption { color: #e1d2b4; text-shadow: 0 2px 12px #000; }
+.al-intro {
+  margin: 26px auto 0; width: min(94%, 1320px); padding: 82px 28px 72px;
+  border: 1px solid rgba(255,255,255,.12); border-radius: 32px; overflow: hidden;
+  background: linear-gradient(145deg, rgba(30,36,42,.88), rgba(12,16,20,.94));
+}
+.al-intro::after {
+  background: linear-gradient(rgba(8,12,16,.80), rgba(8,12,16,.88)),
+    url("/images/andrew-luke-lotus.jpg") center 48% / cover no-repeat;
+  opacity: .30;
+}
+.al-intro::before, .al-story::before {
+  background: radial-gradient(ellipse at 12% 20%, rgba(208,190,155,.10), transparent 42%),
+              radial-gradient(ellipse at 90% 80%, rgba(150,166,178,.10), transparent 44%);
+}
+.al-section-heading { color: #dfd0b1; }
+.al-section-heading span, .al-intro h2 em { color: #d6c29a; }
+.al-intro > p { color: #c0c5c9; }
+.al-feature-card {
+  border: 1px solid rgba(255,255,255,.18); border-radius: 24px;
+  background: linear-gradient(145deg, rgba(255,255,255,.105), rgba(255,255,255,.035));
+  -webkit-backdrop-filter: blur(22px) saturate(150%); backdrop-filter: blur(22px) saturate(150%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.16), 0 18px 48px rgba(0,0,0,.18);
+}
+.al-feature-card:hover { border-color: rgba(231,216,184,.55); background: rgba(255,255,255,.12); }
+.al-feature-card > svg, .al-feature-card span { color: #e1d0ac; }
+.al-feature-card p { color: #c0c6cc; }
+.al-story {
+  margin: 26px auto 0; width: min(94%,1320px); overflow: hidden; border-radius: 32px;
+  border: 1px solid rgba(255,255,255,.14);
+  background: linear-gradient(135deg, rgba(31,37,43,.92), rgba(10,14,18,.96));
+}
+.al-story-image { min-height: 520px; }
+.al-story-image::after { background: linear-gradient(0deg, rgba(7,10,13,.55), transparent 70%); }
+.al-story-copy { padding: 65px 12%; }
+.al-story-copy > svg, .al-story-copy .al-eyebrow, .al-text-link { color: #dfcda8 !important; }
+.al-story-copy h2 em { color: #e5d8c0; }
+.al-story-copy > p:not(.al-eyebrow) { color: #c4c9ce; }
+.al-footer {
+  margin-top: 26px; padding: 50px 20px 36px; border: 1px solid rgba(255,255,255,.12);
+  border-radius: 30px 30px 0 0; background: rgba(14,18,22,.78);
+  -webkit-backdrop-filter: blur(25px); backdrop-filter: blur(25px);
+}
+.al-footer > p { color: #ddcba6; }
+.al-footer > small { color: #aeb6bd; }
+/* The same glass language carries through service and owner subpages. */
+.subpage { background-color: #090c10; color: #f4f0e8; }
+.subpage:after { background: radial-gradient(ellipse at 20% 20%, rgba(194,174,133,.10), transparent 45%), radial-gradient(ellipse at 85% 75%, rgba(150,166,178,.10), transparent 42%); }
+.subpage-nav, .price-card, .welcome-card {
+  border: 1px solid rgba(255,255,255,.18) !important; border-radius: 24px !important;
+  background: rgba(255,255,255,.075) !important; color: #f4f0e8;
+  -webkit-backdrop-filter: blur(26px) saturate(155%); backdrop-filter: blur(26px) saturate(155%);
+  box-shadow: var(--glass-shadow);
+}
+.subpage-home, .welcome-action, .welcome-close { border-radius: 999px !important; }
+.price-card:before { background: linear-gradient(90deg, transparent, rgba(225,207,170,.55), transparent); }
+.welcome-overlay { -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.welcome-backdrop { background: rgba(0,0,0,.60); }
+.welcome-art { border-radius: 18px 18px 0 0; }
+/* Keep existing artwork visible on small screens; only adapt glass proportions. */
+@media (max-width: 700px) {
+  .al-header { top: 8px; width: calc(100% - 22px); margin-top: 8px; min-height: 66px; padding: 10px 17px; border-radius: 22px; }
+  .al-hero { width: calc(100% - 16px); min-height: 710px; margin-top: 9px; padding: 48px 17px 72px; align-items: center; border-radius: 28px; background-position: center; }
+  .al-hero-image { background-position: 58% center; }
+  .al-hero-content { padding: 24px 20px; border-radius: 25px; background: rgba(11,14,18,.48); -webkit-backdrop-filter: blur(19px) saturate(145%); backdrop-filter: blur(19px) saturate(145%); }
+  .al-hero h1 { font-size: clamp(54px, 14vw, 76px); }
+  .al-description { font-size: 15px; }
+  .al-buttons { gap: 9px; }
+  .al-button, .al-list-button { width: 100%; min-height: 52px; font-size: 9px; }
+  .al-intro, .al-story { width: calc(100% - 16px); margin-top: 12px; border-radius: 26px; }
+  .al-intro { padding: 54px 18px 44px; }
+  .al-feature-grid { grid-template-columns: 1fr; gap: 12px; }
+  .al-feature-card { min-height: 0; padding: 23px 18px; border-radius: 22px; }
+  .al-story { grid-template-columns: 1fr; }
+  .al-story-image { min-height: 330px; background-position: center; }
+  .al-story-copy { padding: 36px 24px 42px; }
+  .al-footer { margin-top: 12px; border-radius: 26px 26px 0 0; }
+  .welcome-card { border-radius: 24px !important; overflow: hidden; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .al-header, .al-hero-content, .al-feature-card, .al-button-outline, .al-list-button, .subpage-nav, .price-card, .welcome-card {
+    -webkit-backdrop-filter: none; backdrop-filter: none; background-color: rgba(20,24,29,.96) !important;
+  }
+}
